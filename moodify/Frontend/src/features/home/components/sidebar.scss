@@ -1,0 +1,84 @@
+.playlist{
+  width:300px;
+  height:70vh;
+  margin: 2rem 0;
+  overflow-y:auto;
+  background:#111;
+  color:white;
+  padding:10px;
+//   padding: 4rem 0;
+}
+
+/* Scrollbar Styling */
+.playlist::-webkit-scrollbar{
+  width:6px;
+}
+
+.playlist::-webkit-scrollbar-track{
+  background:#111;
+}
+
+.playlist::-webkit-scrollbar-thumb{
+  background:#444;
+  border-radius:10px;
+}
+
+.playlist::-webkit-scrollbar-thumb:hover{
+  background:#666;
+}
+
+/* Playlist Item */
+.playlist-item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px;
+  margin-bottom:5px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:all 0.25s ease;
+}
+
+/* Song Icon */
+.playlist-item .icon{
+  width:35px;
+  height:35px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#222;
+  border-radius:6px;
+  font-size:18px;
+}
+
+/* Song Name */
+.playlist-item .song-name{
+  flex:1;
+  font-size:14px;
+}
+
+/* Hover Effect */
+.playlist-item:hover{
+  background:#222;
+  transform:translateX(4px);
+}
+
+/* Active Playing Song */
+.playlist-item.active{
+  background:#1db954;
+  color:black;
+  font-weight:600;
+}
+
+/* Links */
+.createPlaylist{
+    position:sticky;
+    top:0;
+    z-index:10;
+    margin: 1rem 0;
+   
+        a{
+    color:whitesmoke;
+    text-decoration:none;
+    }
+}

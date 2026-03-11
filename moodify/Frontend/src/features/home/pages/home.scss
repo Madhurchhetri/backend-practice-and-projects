@@ -1,0 +1,31 @@
+.facePlaylist{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+}
+.detect-message{
+width:300px;
+height:200px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+font-size:18px;
+color:#aaa;
+background:#111;
+border-radius:10px;
+border:1px dashed #333;
+animation:fadeIn .5s ease;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
